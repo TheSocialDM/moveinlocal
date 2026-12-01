@@ -306,11 +306,12 @@
           ]
         }
       ],
-      "desc": "Oregon landlords have 31 days after a lease ends to return your deposit or send an itemized accounting. Tips to protect your deposit in Tigard.",
+      "desc": "Oregon landlords have 31 days after your lease ends to refund your deposit, with a written list of any deductions. What renters should know.",
       "sources": [
         "https://www.oregonlegislature.gov/lpro/Publications/LandlordTenantRights.pdf",
         "https://moveinlocal.com/tigard/montage/roommate-2-bedroom/"
-      ]
+      ],
+      "title": "Oregon Security Deposit Return: The 31 Day Rule"
     },
     {
       "slug": "can-rent-go-up-during-first-year-oregon",
@@ -350,11 +351,12 @@
           ]
         }
       ],
-      "desc": "Oregon generally bars rent increases in the first year of a tenancy and requires 90 days written notice after that. What to ask before signing in Tigard.",
+      "desc": "Oregon generally bars rent increases in the first year of a tenancy. After that, most need at least 90 days of written notice. What renters should know.",
       "sources": [
         "https://www.oregonlegislature.gov/lpro/Publications/LandlordTenantRights.pdf",
         "https://moveinlocal.com/tigard/montage/roommate-2-bedroom/"
-      ]
+      ],
+      "title": "Can Rent Go Up in Your First Year in Oregon? Usually No"
     },
     {
       "slug": "pet-friendly-apartments-tigard-large-dogs",

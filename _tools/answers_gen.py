@@ -119,8 +119,8 @@ def build(key, data):
             if s.get('bullets'): secs += '<ul>' + ''.join(f'<li>{e(b)}</li>' for b in s['bullets']) + '</ul>'
         others = [pages[(i + k) % len(pages)] for k in range(1, 5)]
         rel = ''.join(f'<a href="{hubp}{o["slug"]}/"><b>{e(o["q"])}</b><span class="go">Read the answer</span></a>' for o in others)
-        title = f'{a["q"]} | {P["name"]} {P["city"]}'
-        if len(title) > 70: title = a['q']
+        title = a.get('title') or f'{a["q"]} | {P["name"]} {P["city"]}'
+        if not a.get('title') and len(title) > 70: title = a['q']
         out = (head(title, a['desc'], canon, ld) + nav() +
                f'<header class="hero ans-hero"><div class="photo has-img" role="img" aria-label="{e(P["name"])}" style="{hero_bg}"></div><div class="wrap">'
                f'<div class="crumbs"><a href="{gurl}">{e(P["name"])} guide</a> &rsaquo; <a href="{hubp}">Answers</a></div>'

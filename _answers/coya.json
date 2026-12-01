@@ -160,12 +160,13 @@
      "bullets": []
     }
    ],
-   "desc": "How much do you need to earn to rent in Las Vegas? How the 3x rent rule works, how roommates combine income, and what to ask at COYA.",
+   "desc": "Most Las Vegas apartments want gross income of about 3 times the rent. How roommates combine income, when a guarantor helps, and what to ask.",
    "sources": [
     "https://www.leaserunner.com/blog/apartment-income-requirements",
     "https://moveinlocal.com/las-vegas/coya/roommate-2-bedroom/",
     "https://www.coyaliving.com/"
-   ]
+   ],
+   "title": "Income Needed to Rent in Las Vegas: The 3x Rent Guideline"
   },
   {
    "slug": "how-much-can-a-landlord-charge-for-a-security-deposit-in-nevada",
@@ -244,12 +245,13 @@
      "bullets": []
     }
    ],
-   "desc": "What a look and lease special means, how the savings usually work, what to ask before signing, and how Look and Lease works at COYA.",
+   "desc": "A look and lease special usually rewards you for applying or signing the same day you tour. How savings are applied, what to ask, and how it works at COYA.",
    "sources": [
     "https://www.apartmentlist.com/renter-life/look-and-lease-special",
     "https://moveinlocal.com/las-vegas/coya/roommate-2-bedroom/",
     "https://www.coyaliving.com/"
-   ]
+   ],
+   "title": "What Is a Look and Lease Special? How the Savings Work"
   },
   {
    "slug": "what-fees-to-expect-renting-an-apartment-in-las-vegas",
@@ -287,13 +289,14 @@
      "bullets": []
     }
    ],
-   "desc": "The fees to expect when renting in Las Vegas, from application and admin fees to monthly charges, and how COYA's total monthly price works.",
+   "desc": "Application, admin, deposit, monthly and pet fees: what Las Vegas apartments charge besides rent, and why to ask for the total monthly price.",
    "sources": [
     "https://www.apartments.com/blog/the-total-cost-of-renting-an-apartment",
     "https://www.rentcafe.com/blog/local-resources/5-questions-to-ask-before-renting-in-las-vegas/",
     "https://moveinlocal.com/las-vegas/coya/roommate-2-bedroom/",
     "https://www.coyaliving.com/"
-   ]
+   ],
+   "title": "Las Vegas Apartment Fees: What You Pay Besides Rent"
   },
   {
    "slug": "las-vegas-summer-tips-for-apartment-renters",
