@@ -141,13 +141,23 @@ def build(key, data):
     ld = [{'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
             {'@type': 'Question', 'name': a['q'], 'acceptedAnswer': {'@type': 'Answer', 'text': a['short']}} for a in pages]},
           crumbs_ld([])]
-    desc = f'Straight answers to the questions renters ask about {P["name"]} in {P["city"]}: the area, the apartments, pets, fees, leases and move in.'
-    out = (head(f'{P["name"]} {P["city"]} questions renters ask | MoveInLocal', desc, canon, ld) + nav() +
+    # hub title, description and reviews block are kept from the live hub
+    hub_title = f'{P["name"]} {P["city"]} questions renters ask | MoveInLocal'
+    desc = f'Straight answers to the questions renters ask about {P["name"]} in {P["city"]}.'
+    reviews = ''
+    hubf = f'{ROOT}{hubp}index.html'
+    if os.path.exists(hubf):
+        old = open(hubf).read()
+        hub_title = html.unescape(grab(old, r'<title>(.*?)</title>').group(1))
+        desc = html.unescape(grab(old, r'<meta name="description" content="([^"]*)"').group(1))
+        m = re.search(r'<!--reviews-->.*?<!--/reviews-->', old, re.S)
+        if m: reviews = m.group(0)
+    out = (head(hub_title, desc, canon, ld) + nav() +
            f'<header class="hero ans-hero"><div class="photo has-img" role="img" aria-label="{e(P["name"])}" style="{hero_bg}"></div><div class="wrap">'
            f'<div class="crumbs"><a href="{gurl}">{e(P["name"])} guide</a> &rsaquo; Answers</div>'
            f'<div class="eyebrow">{e(P["name"])}, {e(P["city"])}</div><h1>Questions renters ask about <em>{e(P["name"])}</em>.</h1>'
            f'<p class="lead">Straight answers about the area, the apartments and moving in. Checked {NICE}.</p></div></header>'
-           f'<section class="related"><div class="wrap"><div class="qlist">{cards}</div></div></section>' + final() + tail())
+           f'<section class="related"><div class="wrap"><div class="qlist">{cards}</div></div></section>' + reviews + final() + tail())
     open(f'{ROOT}{hubp}index.html', 'w').write(out)
     urls.insert(0, canon)
     return urls
